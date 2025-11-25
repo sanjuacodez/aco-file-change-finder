@@ -1,0 +1,468 @@
+/**
+ * Admin styles for File Change Finder plugin
+ *
+ * @package AcoFileChangeFinder
+ * @since   1.0.0
+ */
+
+/* Admin Container */
+.afcf-admin-container {
+    max-width: 1200px;
+}
+
+/* Tabs */
+.afcf-nav-tab-wrapper {
+    margin-bottom: 20px;
+}
+
+.afcf-tab-content {
+    display: none;
+}
+
+.afcf-tab-content.active {
+    display: block;
+}
+
+/* Status Panel */
+.afcf-status-panel .inside {
+    padding: 15px;
+}
+
+.afcf-status-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.afcf-status-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.afcf-status-item strong {
+    color: #23282d;
+    font-size: 13px;
+}
+
+.afcf-status-enabled {
+    color: #46b450;
+    font-weight: 600;
+}
+
+.afcf-status-disabled {
+    color: #dc3232;
+    font-weight: 600;
+}
+
+/* Action Buttons */
+.afcf-action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.afcf-action-buttons .button .dashicons {
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+.afcf-action-buttons .button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Scan Result */
+.afcf-scan-result {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    border-left: 4px solid #0073aa;
+    background: #f7f7f7;
+}
+
+.afcf-scan-result.success {
+    border-left-color: #46b450;
+    background: #f0f8f0;
+}
+
+.afcf-scan-result.error {
+    border-left-color: #dc3232;
+    background: #fdf0f0;
+}
+
+.afcf-scan-result.loading {
+    border-left-color: #ffb900;
+    background: #fffbf0;
+}
+
+.afcf-result-content {
+    margin: 0;
+}
+
+/* Summary Stats */
+.afcf-summary-stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.afcf-stat-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    min-width: 120px;
+}
+
+.afcf-stat-box .dashicons {
+    font-size: 32px;
+    width: 32px;
+    height: 32px;
+    margin-bottom: 10px;
+}
+
+.afcf-stat-box .count {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.afcf-stat-box .label {
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+}
+
+.afcf-stat-box.new .dashicons,
+.afcf-stat-box.new .count {
+    color: #46b450;
+}
+
+.afcf-stat-box.modified .dashicons,
+.afcf-stat-box.modified .count {
+    color: #ffb900;
+}
+
+.afcf-stat-box.deleted .dashicons,
+.afcf-stat-box.deleted .count {
+    color: #dc3232;
+}
+
+/* Results Table */
+.afcf-results-filter {
+    margin-bottom: 15px;
+}
+
+.afcf-results-filter .button.active {
+    background: #0073aa;
+    color: #fff;
+    border-color: #0073aa;
+}
+
+.afcf-results-table td {
+    vertical-align: middle;
+}
+
+.afcf-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.afcf-badge-new {
+    background: #46b450;
+}
+
+.afcf-badge-modified {
+    background: #ffb900;
+    color: #333;
+}
+
+.afcf-badge-deleted {
+    background: #dc3232;
+}
+
+/* DB Changes Section */
+.afcf-db-changes-section {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+}
+
+.afcf-db-changes-section h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.afcf-db-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.afcf-db-list li {
+    padding: 5px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.afcf-db-list li:last-child {
+    border-bottom: none;
+}
+
+.afcf-db-list .dashicons {
+    color: #0073aa;
+    margin-right: 5px;
+}
+
+/* History Accordion */
+.afcf-history-item {
+    border: 1px solid #ccd0d4;
+    margin-bottom: 10px;
+    background: #fff;
+    border-radius: 4px;
+}
+
+.afcf-history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    cursor: pointer;
+    background: #f9f9f9;
+    border-bottom: 1px solid transparent;
+}
+
+.afcf-history-header:hover {
+    background: #f1f1f1;
+}
+
+.afcf-history-item.open .afcf-history-header {
+    border-bottom-color: #ccd0d4;
+    background: #f1f1f1;
+}
+
+.afcf-history-date {
+    font-weight: bold;
+    color: #23282d;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.afcf-history-summary {
+    color: #666;
+}
+
+.afcf-history-toggle .dashicons {
+    transition: transform 0.2s;
+}
+
+.afcf-history-item.open .afcf-history-toggle .dashicons {
+    transform: rotate(180deg);
+}
+
+.afcf-history-content {
+    padding: 15px;
+    background: #fff;
+}
+
+.afcf-history-section {
+    margin-bottom: 15px;
+}
+
+.afcf-history-section h4 {
+    margin: 0 0 10px 0;
+    color: #23282d;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+.afcf-history-section ul {
+    margin: 0;
+    padding-left: 20px;
+    list-style: disc;
+}
+
+.afcf-history-section li {
+    margin-bottom: 5px;
+    word-break: break-all;
+}
+
+/* Settings Panel */
+.afcf-settings-panel .form-table th {
+    width: 200px;
+}
+
+.afcf-settings-panel .form-table td {
+    vertical-align: top;
+}
+
+.afcf-settings-panel .description {
+    margin-top: 5px;
+    font-style: italic;
+}
+
+/* Fix WordPress settings sections styling */
+.afcf-settings-panel .inside h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    background: #f1f1f1;
+    border-left: 4px solid #0073aa;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.afcf-settings-panel .inside h3:first-child {
+    margin-top: 0;
+}
+
+.afcf-settings-panel .inside .form-table {
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.afcf-settings-panel .inside .form-table:last-of-type {
+    margin-bottom: 0;
+}
+
+/* WordPress settings section styling overrides */
+.afcf-settings-panel .inside .form-table th {
+    padding-left: 15px;
+}
+
+.afcf-settings-panel .inside .form-table td {
+    padding-right: 15px;
+}
+
+/* Section description styling */
+.afcf-settings-panel .inside p {
+    margin: 0 0 15px 0;
+    color: #666;
+    font-style: italic;
+}
+
+/* System diagnostics styling */
+.afcf-system-info {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.afcf-system-info table {
+    background: white;
+    margin: 0;
+}
+
+.status-good {
+    color: #46b450;
+    font-weight: bold;
+}
+
+.status-warning {
+    color: #ffb900;
+    font-weight: bold;
+}
+
+.status-error {
+    color: #dc3232;
+    font-weight: bold;
+}
+
+/* Info Panel */
+.afcf-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.afcf-info-item h4 {
+    margin: 0 0 10px 0;
+    color: #23282d;
+    font-size: 14px;
+}
+
+.afcf-info-item p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.afcf-info-item ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.afcf-info-item li {
+    margin-bottom: 5px;
+    line-height: 1.4;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .afcf-status-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .afcf-action-buttons {
+        flex-direction: column;
+    }
+
+    .afcf-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .afcf-changes-panel .hndle {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}
+
+/* Loading Animation */
+@keyframes afcf-loading {
+    0% {
+        opacity: 0.4;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.4;
+    }
+}
+
+.afcf-loading {
+    animation: afcf-loading 1.5s infinite;
+}
+
+/* Accessibility */
+.afcf-scan-result:focus,
+.afcf-file-list:focus {
+    outline: 2px solid #0073aa;
+    outline-offset: -2px;
+}
+
+/* Print Styles */
+@media print {
+    .afcf-action-buttons {
+        display: none;
+    }
+}
